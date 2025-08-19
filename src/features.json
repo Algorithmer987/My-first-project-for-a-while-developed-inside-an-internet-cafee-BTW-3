@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Real-Time Communication",
+    "description": "Enable users to interact in real-time with features like chat, notifications, and live updates using WebSockets and Socket.io."
+  },
+  {
+    "id": 2,
+    "title": "Responsive Design",
+    "description": "Ensure a seamless user experience across devices with mobile-first, responsive layouts built with HTML5, CSS3, and media queries."
+  },
+  {
+    "id": 3,
+    "title": "Database Management",
+    "description": "Utilize NoSQL databases like MongoDB or SQL-based systems to manage data, ensuring high performance and scalability."
+  },
+  {
+    "id": 4,
+    "title": "User Authentication",
+    "description": "Implement secure user authentication and authorization with technologies like JWT (JSON Web Tokens) and OAuth."
+  },
+  {
+    "id": 5,
+    "title": "API Integration",
+    "description": "Seamlessly integrate third-party APIs to enhance app functionality, whether for payment processing, data retrieval, or social media sharing."
+  },
+  {
+    "id": 6,
+    "title": "Real-Time Analytics",
+    "description": "Track and display real-time analytics for users, admins, or business owners to monitor activity and performance."
+  },
+  {
+    "id": 7,
+    "title": "Cloud Hosting",
+    "description": "Deploy applications to cloud services like AWS or Heroku for better performance, scalability, and reliability."
+  },
+  {
+    "id": 8,
+    "title": "Automated Testing",
+    "description": "Automate unit and integration testing to ensure app stability using tools like Jest, Mocha, or Cypress."
+  }
+]
